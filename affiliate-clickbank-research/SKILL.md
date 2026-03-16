@@ -14,17 +14,17 @@ Identify promising ClickBank offers for promotion and produce a short, structure
 
 Use this skill when the user asks:
 
-- “Find ClickBank products to promote”
-- “Research ClickBank offers in [niche]”
-- “Which ClickBank offers look viable?”
+- “Find ClickBank & or ClickFunnels products to promote”
+- “Research ClickBank offers in [Health & wellness, Digital Products, High-ticket Items]”
+- “Which ClickBank offers look viable based off of there metrics, Conversion Rate, CTR etc.?”
 
 ## Inputs to collect (ask if missing)
 
 - Niche / audience:
-- Target market (geo, language):
+- Target market (health & wellness, Digital Products, High-ticket Items):
 - Preferred product types (course, software, membership, coaching, etc.):
 - Price band (low/mid/high-ticket) + whether recurring is desired:
-- Promotion channels (SEO, YouTube, email, paid ads, etc.):
+- Promotion channels (SEO wordpress page for High_ticket Item, YouTube, Tictok, Pinterest, instagram, Facebook):
 - Risk constraints (avoid restricted categories, avoid claims-heavy verticals, etc.):
 
 ## Workflow
